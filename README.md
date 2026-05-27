@@ -1,0 +1,11 @@
+1. The Over-fetching Problem: In your own words, explain the concepts of “over-fetching” and “under-fetching” in the context of a REST API. How does GraphQL's query language inherently solve this problem?
+
+    - Over-fetching happens when a REST API returns more data than the client actually needs, while under-fetching happens when the client does not receive enough data and must make additional requests to gather everything it needs. GraphQL solves this problem by allowing clients to request only the exact fields they need in a single query, reducing unnecessary data transfer and minimizing extra API requests.
+
+2. Endpoint and Schema Philosophy: Compare the endpoint structure of a typical REST API with that of a GraphQL API. How does GraphQL's strongly-typed schema benefit frontend developers?
+
+    - GraphQL's strongly-typed schema benefits frontend developers because it clearly defines all available data types, fields, and relationships, making APIs easier to understand, validate, and predict. This improves development speed, reduces errors, and provides better tooling features like auto-completion and documentation.
+
+3. Caching and Complexity: Caching is often cited as a major advantage of REST. Explain why caching is simpler in REST compared to GraphQL. What is a use case where the flexibility of GraphQL might outweigh its caching complexity?
+
+    - Caching is simpler in REST because each resource usually has its own unique URL. REST endpoints return predictable data structures, caching systems can efficiently identify when the same request is made again. In GraphQL, most requests are sent to a single endpoint and clients can request different combinations of fields each time, making caching more complex because responses are less predictable. GraphQL's flexibility can outweigh its caching complexity in applications that need highly customized or connected data, such as social media platforms or dashboards, where clients benefit from retrieving multiple related resources in a single query instead of making many separate REST requests.
